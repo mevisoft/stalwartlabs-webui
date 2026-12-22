@@ -28,6 +28,10 @@
   <a href="https://matrix.to/#/#stalwart:matrix.org"><img src="https://img.shields.io/matrix/stalwartmail%3Amatrix.org?label=Join%20Matrix&logo=matrix&style=flat-square" alt="Matrix"></a>
 </p>
 
+> **LuisML Mail** is a modified version of [Stalwart WebUI](https://github.com/stalwartlabs/webui), changed on 2026-12-22.
+> It replaces the panel's name and icon, and its build leaves out the pages licensed only under the SEL (dashboard and tracing).
+> The build is distributed under the AGPL-3.0. It is not affiliated with or endorsed by Stalwart Labs.
+
 ## Features
 
 **Stalwart WebUI** is schema-driven single-page application for administering [Stalwart](https://stalw.art). After authentication the panel fetches a JSON schema from the server and dynamically generates all forms, lists, navigation, and layouts from that schema. Nothing is hardcoded.

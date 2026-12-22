@@ -24,8 +24,11 @@ function checkSpecialLink(
   canGet?: CanGet,
 ): SpecialLinkInfo | null {
   const page = matchRoutePage(viewName);
-  if (!page && !viewName.startsWith(CUSTOM_COMPONENT_PREFIX)) return null;
-  const rule = page?.gate;
+  if (!page) {
+    // Components this build does not ship (the SEL-only pages) must not appear in the navigation.
+    return viewName.startsWith(CUSTOM_COMPONENT_PREFIX) ? { visible: false, enterprise: false } : null;
+  }
+  const rule = page.gate;
   if (!rule) return { visible: true, enterprise: false };
 
   const backing = rule.backingObject ? resolveObject(schema, rule.backingObject) : null;

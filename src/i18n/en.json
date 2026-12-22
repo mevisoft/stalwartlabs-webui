@@ -622,6 +622,7 @@
     "continue": "Continue",
     "error": "An unexpected error occurred",
     "prompt": "Enter your account name to continue",
+    "sourceCode": "Based on Stalwart WebUI · Source code",
     "title": "Sign in",
     "usernamePlaceholder": "user@example.com"
   },
@@ -639,7 +640,7 @@
     "typeToSearch": "Type a name or email address to search."
   },
   "version": {
-    "label": "Stalwart WebUI v{{version}}"
+    "label": "LuisML Mail · based on Stalwart WebUI v{{version}}"
   },
   "oauth": {
     "backToLogin": "Back to login",

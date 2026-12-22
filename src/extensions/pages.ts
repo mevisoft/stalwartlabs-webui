@@ -5,11 +5,6 @@
  */
 
 import { lazyPage } from '@/extensions/lazy';
-// SPDX-SnippetBegin
-// SPDX-FileCopyrightText: 2020 Stalwart Labs <hello@stalw.art>
-// SPDX-License-Identifier: LicenseRef-SEL
-import { SEL_PAGES } from '@/extensions/pages.sel';
-// SPDX-SnippetEnd
 import { resolveObject } from '@/lib/schemaResolver';
 import type { PermissionCheckers } from '@/lib/permissions';
 import type { ObjectMatch, PageComponent, PageGate, PageMode, PageOverride, RouteMatch } from '@/extensions/types';
@@ -92,11 +87,6 @@ export const PAGES: readonly PageOverride[] = [
       (m) => m.SenderListPage,
     ),
   },
-  // SPDX-SnippetBegin
-  // SPDX-FileCopyrightText: 2020 Stalwart Labs <hello@stalw.art>
-  // SPDX-License-Identifier: LicenseRef-SEL
-  ...SEL_PAGES,
-  // SPDX-SnippetEnd
 ];
 
 export interface RoutePage {
