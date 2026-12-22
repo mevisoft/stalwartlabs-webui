@@ -1,7 +1,7 @@
 {
   "client_name": "LuisML Mail",
   "client_uri": "https://luisml.com",
-  "logo_uri": "logo.svg",
+  "logo_uri": "luisml-logo.svg",
   "redirect_uris": ["oauth/callback"],
   "post_logout_redirect_uris": ["login"],
   "token_endpoint_auth_method": "none",
