@@ -8,6 +8,8 @@ import { create } from 'zustand';
 import { isCommunityEdition } from '@/lib/permissions';
 
 export const DEFAULT_LOCALE = 'en-US';
+/** Language of the interface for accounts without a chosen locale. */
+export const APP_LOCALE = 'es';
 
 export type Edition = 'enterprise' | 'community' | (string & {});
 

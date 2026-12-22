@@ -15,7 +15,7 @@ import {
   type LocalDate,
 } from '@/lib/localDateTime';
 import { WEEKDAYS, type Weekday } from '@/lib/weeklySchedule';
-import { DEFAULT_LOCALE, useAccountStore } from '@/stores/accountStore';
+import { APP_LOCALE, DEFAULT_LOCALE, useAccountStore } from '@/stores/accountStore';
 
 export type DateInput = string | number | Date;
 
@@ -23,7 +23,7 @@ export function getFormatLocale(): string {
   const { locale } = useAccountStore.getState();
   if (locale && locale !== DEFAULT_LOCALE) return locale;
   const nav = typeof navigator !== 'undefined' ? (navigator.languages ?? [navigator.language]) : [];
-  return nav[0] || DEFAULT_LOCALE;
+  return nav.find((l) => l?.split('-')[0] === APP_LOCALE) ?? APP_LOCALE;
 }
 
 const numberFormats = new Map<string, Intl.NumberFormat>();

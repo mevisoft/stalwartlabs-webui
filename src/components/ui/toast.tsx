@@ -8,6 +8,7 @@ import * as React from 'react';
 import { cva, type VariantProps } from 'class-variance-authority';
 import { X } from 'lucide-react';
 
+import i18n from '@/i18n';
 import { cn } from '@/lib/utils';
 
 function ToastViewport({ className, ...props }: React.ComponentProps<'ol'>) {
@@ -69,7 +70,7 @@ function ToastClose({ className, ...props }: React.ComponentProps<'button'>) {
   return (
     <button
       data-slot="toast-close"
-      aria-label="Close"
+      aria-label={i18n.t('common.close')}
       className={cn(
         'absolute right-1.5 top-1.5 rounded-full p-1 text-foreground/60 transition-colors hover:bg-muted hover:text-foreground focus:outline-none focus:ring-1 focus:ring-ring',
         className,
