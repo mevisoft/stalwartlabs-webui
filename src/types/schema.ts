@@ -375,7 +375,10 @@ export interface FormField {
 }
 
 export interface Layout {
+  /** Identifier of the section, also part of the page URLs. */
   name: string;
+  /** Translated name; the server does not send one. */
+  label?: string;
   icon: string;
   items: LayoutItem[];
 }

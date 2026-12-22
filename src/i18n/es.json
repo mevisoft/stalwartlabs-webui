@@ -652,8 +652,8 @@
   "logout": "Cerrar sesión",
   "principal": {
     "adminHint": "La búsqueda en el directorio está desactivada para los usuarios.",
-    "adminLink": "Cámbialo en Settings > Sharing",
-    "directoryOff": "Para elegir a otras personas y salas se necesita la búsqueda en el directorio, que tu administrador desactivó. Pídele que active 'Allow Directory Queries' o que lo configure por ti.",
+    "adminLink": "Cámbialo en Ajustes > Uso compartido",
+    "directoryOff": "Para elegir a otras personas y salas se necesita la búsqueda en el directorio, que tu administrador desactivó. Pídele que active 'Permitir consultas al directorio' o que lo configure por ti.",
     "noMatch": "No hay cuentas que coincidan.",
     "searchPlaceholder": "Buscar por nombre o correo",
     "typeToSearch": "Escribe un nombre o un correo electrónico para buscar."
