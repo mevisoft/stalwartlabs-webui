@@ -83,7 +83,7 @@ export function TopBar() {
           </Link>
         </TooltipTrigger>
         <TooltipContent side="bottom">
-          {t('version.label', 'LuisML Mail · based on Stalwart WebUI v{{version}}', { version: __APP_VERSION__ })}
+          {t('version.label', 'Webmail · v{{version}}', { version: __APP_VERSION__ })}
         </TooltipContent>
       </Tooltip>
 

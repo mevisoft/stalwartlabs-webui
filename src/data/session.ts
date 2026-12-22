@@ -65,9 +65,9 @@ export async function initializeSession(signal?: AbortSignal): Promise<true> {
   useAuthStore
     .getState()
     .setSession(info.accounts, info.primaryAccountId, info.apiUrl, info.maxObjectsInGet, info.maxObjectsInSet);
+  useSchemaStore.getState().setSchema(await translateSchema(schema));
   useAccountStore.getState().setAccountInfo(account.permissions, account.edition, account.locale);
   setLocale(account.locale);
-  useSchemaStore.getState().setSchema(await translateSchema(schema));
   return true;
 }
 

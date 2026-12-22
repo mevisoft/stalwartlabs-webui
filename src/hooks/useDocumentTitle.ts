@@ -7,7 +7,7 @@
 import { useEffect } from 'react';
 import { useBrand } from '@/data/branding';
 
-const APP_NAME = 'LuisML Mail';
+const APP_NAME = 'Webmail';
 
 export function documentTitle(title: string | null | undefined, appName: string | null | undefined): string {
   const name = appName || APP_NAME;

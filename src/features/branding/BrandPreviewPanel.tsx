@@ -9,7 +9,7 @@ import { useTranslation } from 'react-i18next';
 import { ChevronDown, Eye, Moon, Sun } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { StalwartLogo } from '@/components/common/Logo';
+import { DefaultLogo } from '@/components/common/Logo';
 import { useSchemaStore } from '@/stores/schemaStore';
 import { useUIStore } from '@/stores/uiStore';
 import { cn } from '@/lib/utils';
@@ -59,7 +59,7 @@ function BrandMark({
   const logo = brandLogoFor(model, scheme);
   if (logo) return <img src={logo} alt="" className={cn('h-7 w-auto max-w-[200px] object-contain', className)} />;
   if (model.displayName) return <span className="text-lg font-bold tracking-tight">{model.displayName}</span>;
-  return <StalwartLogo />;
+  return <DefaultLogo />;
 }
 
 function Footer({
@@ -150,7 +150,7 @@ function EmailStage({ model, scheme }: { model: BrandPreviewModel; scheme: Brand
     <div className="rounded-2xl p-3" style={stageStyle(model, scheme)} data-slot="brand-preview-email">
       <div className="overflow-hidden rounded-xl bg-[var(--stage-card)] font-sans">
         <div className="flex items-center gap-2.5 border-b-[3px] border-[var(--stage-primary)] px-4 py-3">
-          {icon ? <img src={icon} alt="" className="h-7 max-w-[120px] rounded-md object-contain" /> : <StalwartLogo />}
+          {icon ? <img src={icon} alt="" className="h-7 max-w-[120px] rounded-md object-contain" /> : <DefaultLogo />}
           {model.displayName && <span className="text-sm font-bold">{model.displayName}</span>}
         </div>
         <div className="px-4 py-3 text-[12.5px]">

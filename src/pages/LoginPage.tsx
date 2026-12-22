@@ -100,14 +100,6 @@ export default function LoginPage() {
           </Button>
         </form>
       </div>
-      <a
-        href="https://github.com/mevisoft/stalwartlabs-webui/tree/luisml"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="relative mt-6 text-xs text-muted-foreground hover:underline"
-      >
-        {t('login.sourceCode', 'Based on Stalwart WebUI · Source code')}
-      </a>
     </div>
   );
 }

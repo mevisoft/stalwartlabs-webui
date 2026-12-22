@@ -1,5 +1,5 @@
 {
-  "client_name": "LuisML Mail",
+  "client_name": "Webmail",
   "client_uri": "https://luisml.com",
   "logo_uri": "luisml-logo.svg",
   "redirect_uris": ["oauth/callback"],

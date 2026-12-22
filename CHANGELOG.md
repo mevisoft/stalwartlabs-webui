@@ -6,12 +6,6 @@ All notable changes to this project will be documented in this file. This projec
 
 ### Fixed
 - El inicio de sesión y la pestaña del navegador muestran el logo de LuisML Mail aunque el navegador tenga guardado el anterior.
-
-## [2.3.1] LuisML Mail - 2026-12-22
-
-Versión modificada de [stalwartlabs/webui](https://github.com/stalwartlabs/webui) 2.3.1, con licencia AGPL-3.0.
-
-### Added
 - Español como idioma predeterminado, con los menús y formularios del servidor traducidos. Las ayudas largas, los permisos y los tipos de evento y métrica siguen en inglés.
 
 ### Changed
